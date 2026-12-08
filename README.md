@@ -170,9 +170,9 @@
 
 <h2><i>My GitHub Status</i></h2>
 
-[![My GitHub Stats](/assets/stats.svg)](https://github-readme-stats-swart-six-69.vercel.app/api?username=FatihYigit35&card_width=450&show_icons=true&locale=en&theme=chartreuse-dark)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=FatihYigit35&show_icons=true&include_all_commits=true&theme=chartreuse-dark)](https://github-stats-extended.vercel.app/api?username=FatihYigit35&show_icons=true&include_all_commits=true&theme=chartreuse-dark)
 
-[![My Most Used Languges](/assets/used_languages.svg)](https://github-readme-stats-swart-six-69.vercel.app/api/top-langs?username=FatihYigit35&card_width=450&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=FatihYigit35&layout=compact&langs_count=6&theme=chartreuse-dark)](https://github-stats-extended.vercel.app/api/top-langs?username=FatihYigit35&layout=compact&langs_count=6&theme=chartreuse-dark)
 
 <h1></h1>
 
